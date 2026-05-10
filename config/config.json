@@ -1,0 +1,23 @@
+{
+  "llm": {
+    "api_base": "https://api.deepseek.com",
+    "api_key": "",
+    "model": "deepseek-chat",
+    "temperature": 0.7,
+    "system_prompt": "你是一个有用的AI助手。"
+  },
+  "voice": {
+    "model_size": "base",
+    "language": "zh",
+    "vad_threshold": 0.5
+  },
+  "tts": {
+    "enabled": true,
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "speed": 1.0
+  },
+  "shortcuts": {
+    "voice_key": "ctrl+shift+v",
+    "toggle_window": "ctrl+shift+w"
+  }
+}
